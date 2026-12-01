@@ -2,9 +2,6 @@
 
 Hệ thống giám sát môi trường vườn trồng và tự động điều khiển **quạt** và **bơm tưới** dựa trên dữ liệu cảm biến, đồng thời cho phép theo dõi, điều khiển từ xa qua **Blynk IoT**. Dự án gồm cả phần **thiết kế phần cứng (Schematic, PCB trên Altium Designer)** và **firmware cho 2 ESP32**.
 
-![Ảnh mạch thực tế](images/hardware.jpg)
-<!-- Thay bằng ảnh thật của bạn -->
-
 ## Tính năng
 
 - Đo nhiệt độ, độ ẩm không khí (DHT22) và độ ẩm đất (cảm biến analog, ADC).
