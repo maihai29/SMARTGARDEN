@@ -41,8 +41,6 @@ Sơ đồ nguyên lý chia thành 5 khối:
 | **Dữ liệu** | DHT22 và cảm biến độ ẩm đất |
 | **Hiển thị** | Màn hình TFT 8 chân, giao tiếp SPI |
 
-Sơ đồ nguyên lý: [`hardware/schematic.pdf`](hardware/schematic.pdf)
-
 ### Danh sách linh kiện chính
 
 | Linh kiện | Số lượng | Ghi chú |
@@ -145,13 +143,6 @@ Giá trị mặc định: ngưỡng nhiệt độ 32 °C, ngưỡng độ ẩm �
 ├── images/            # Ảnh mạch, PCB, dashboard Blynk
 └── README.md
 ```
-
-## Hình ảnh
-
-| Sơ đồ nguyên lý | PCB | Dashboard Blynk |
-|---|---|---|
-| ![schematic](images/schematic.png) | ![pcb](images/pcb.png) | ![blynk](images/blynk.png) |
-
 ## Kết quả
 
 - [Mô tả kết quả thật: hệ thống chạy ổn định bao lâu, độ trễ cập nhật, ngưỡng đã thử...]
